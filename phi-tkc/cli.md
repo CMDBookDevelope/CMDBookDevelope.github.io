@@ -45,4 +45,4 @@ CPU 编码仍需能初始化图形渲染路径。若缺少编码器或素材，�
 | `-e` / `--encoder` | `auto`。使用硬件编码前确认平台与驱动支持。 |
 | `--target-audio`、`--audio-format` | `48000`、`flac`。 |
 
-如需自动处理多份谱面，可由脚本逐份调用 CLI，为每份结果指定独立文件名，检查进程退出状态和日志。若要服务手机或浏览器，使用服务器子命令。 [远程渲染与 WebUI](#/remote) · [CLI 参数实现](https://github.com/CMDBookDevelope/Phi-TKC/blob/main/src-tauri/src/render.rs)
+如需自动处理多份谱面，可由脚本逐份调用 CLI，为每份结果指定独立文件名，检查进程退出状态和日志。若要服务手机或浏览器，使用服务器子命令。 [远程渲染与 WebUI](/remote) · [CLI 参数实现](https://github.com/CMDBookDevelope/Phi-TKC/blob/main/src-tauri/src/render.rs)

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Phi-TKC 中文使用手册。查找安装、Phigros 谱面渲染、RPE、命令行和远程渲染的操作指南。">
+  <meta name="theme-color" content="#f5f9fb">
+  <title>Phi-TKC 使用手册</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/themes/vue.css">
+  <link rel="stylesheet" href="./theme.css">
+</head>
+<body class="phi-docs">
+  <nav class="phi-top" aria-label="网站导航">
+    <a class="phi-brand" href="#/">Phi-TKC <span>使用手册</span></a>
+    <div class="phi-links">
+      <a href="#/start">快速上手</a>
+      <a href="#/download">下载</a>
+      <a href="https://github.com/CMDBookDevelope/Phi-TKC">GitHub</a>
+    </div>
+  </nav>
+  <div id="app">正在加载 Phi-TKC 使用手册…</div>
+  <noscript>本手册由 Docsify 加载，需要启用 JavaScript。也可以直接查看 <a href="https://github.com/CMDBookDevelope/Phi-TKC">Phi-TKC 项目</a>。</noscript>
+  <script>
+    window.$docsify = {
+      homepage: 'home.md',
+      loadSidebar: 'sidebar.md',
+      alias: { '/.*/sidebar.md': '/sidebar.md' },
+      routerMode: 'hash',
+      subMaxLevel: 2,
+      auto2top: true,
+      topMargin: 70,
+      themeColor: '#125f71',
+      notFoundPage: 'not-found.md'
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/docsify.min.js"></script>
+</body>
+</html>
